@@ -1,0 +1,14 @@
+ultralytics
+opencv-python
+supervision
+mavsdk
+numpy
+pyyaml
+loguru
+pandas
+matplotlib
+scipy
+torch
+torchvision
+torchaudio
+pip-system-site-packages

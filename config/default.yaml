@@ -1,0 +1,26 @@
+perception:
+  model_path: "models/yolov8n.pt"
+  confidence_threshold: 0.5
+  iou_threshold: 0.45
+  target_classes: [0]  # person
+  frame_width: 640
+  frame_height: 480
+
+control:
+  yaw_kP: 0.05
+  yaw_kI: 0.001
+  yaw_kD: 0.01
+  pitch_kP: 0.1
+  pitch_kI: 0.002
+  pitch_kD: 0.02
+  target_distance_m: 5.0
+  max_velocity: 2.0
+
+navigation:
+  connection_url: "udpin://0.0.0.0:14540"
+  takeoff_altitude: 5.0
+
+telemetry:
+  log_level: "INFO"
+  save_csv: true
+  visualization: true

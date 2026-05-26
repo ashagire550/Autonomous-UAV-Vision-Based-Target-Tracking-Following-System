@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# AI Models
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Data & Config
+config/secret*.yaml
+*.csv
+*.log
+
+# Simulation
+simulation/px4/
+simulation/gazebo/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
